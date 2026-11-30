@@ -1,6 +1,6 @@
 # Source status
 
-Checked 2026-11-23 17:32 UTC by `scripts/check_sources.R`. Do not edit by hand.
+Checked 2026-11-30 18:33 UTC by `scripts/check_sources.R`. Do not edit by hand.
 
 Status values: `ok`, `new files` (posted upstream, not in raw/), `upstream changed` (ETag or Last-Modified differs from the last fetch), `stale` (the school year that should be available by now has not been ingested), `unreachable` (an HTTP error), `no response` (the runner could not connect; check from a workstation), `pattern matched nothing`, `not automatable` (manual, request or dashboard sources; staleness only), `unverifiable` (site blocks this client).
 
