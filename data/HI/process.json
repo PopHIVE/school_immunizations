@@ -88,7 +88,7 @@
       }
     }
   ],
-  "checked": "2026-12-02 23:45:23",
+  "checked": "2026-12-04 02:41:49",
   "check_results": {
     "data/HI/standard/data.csv.gz": {
       "measures": ["type_changed: geography", "missing_info: geography_name", "missing_info: type", "missing_info: school_name", "missing_info: school_type", "missing_info: grade"]
