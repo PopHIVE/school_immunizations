@@ -18,7 +18,7 @@
       }
     }
   ],
-  "checked": "2026-12-07 10:42:05",
+  "checked": "2026-12-08 12:34:21",
   "check_results": {
     "data/CO/raw/CDPHE_Colorado_School_and_Child_Care_Immunization_County_Data_.csv": {
       "data": "not_compressed"
@@ -61,7 +61,7 @@
       "http_status": 200,
       "bytes": 4921025,
       "sha256": "199ba14f05087cdf249fbf64783983be284adca8c50add6da431de6a741d990c",
-      "fetched_at": "2026-12-07 10:39:29",
+      "fetched_at": "2026-12-08 12:32:01",
       "attempts": 1
     },
     "raw/cdphe_sccidr_statewide.csv": {
@@ -71,7 +71,7 @@
       "http_status": 200,
       "bytes": 68058,
       "sha256": "96adfbaa4f8532f414c58e9615dad982cadc68cfa0e33701c46e171e75d184fb",
-      "fetched_at": "2026-12-07 10:39:30",
+      "fetched_at": "2026-12-08 12:32:01",
       "attempts": 1
     },
     "raw/cdphe_sccidr_district.csv": {
@@ -81,18 +81,18 @@
       "http_status": 200,
       "bytes": 9134510,
       "sha256": "016aa7c87f06f03f9dd71acce69694452c57b80c6a8d2ea6d7ed4b7ec266455c",
-      "fetched_at": "2026-12-07 10:39:34",
+      "fetched_at": "2026-12-08 12:32:03",
       "attempts": 1
     },
     "raw/cdphe_sccidr_facility_2017_2022.csv.gz": {
       "url": "https://www.cohealthmaps.dphe.state.co.us/arcgis/rest/services/OPEN_DATA/cdphe_sccidr/MapServer/5/query",
       "dest": "raw/cdphe_sccidr_facility_2017_2022.csv.gz",
-      "status": "failed",
+      "status": "unchanged",
+      "http_status": 200,
       "bytes": 4704335,
       "sha256": "f6f4dccf9a38136e11d6d09170c188159f5cd36901249eb3e3897c9ab3f5ed99",
-      "fetched_at": "2026-12-07 10:39:49",
-      "attempts": 1,
-      "error": "arcgis: file1f413888c2f2.csv could not be downloaded from https://www.cohealthmaps.dphe.state.co.us/arcgis/rest/services/OPEN_DATA/cdphe_sccidr/MapServer/5/query (response is not JSON) and there is no committed copy to fall back on"
+      "fetched_at": "2026-12-08 12:32:27",
+      "attempts": 1
     },
     "raw/cdphe_sccidr_facility_2023_2025.csv.gz": {
       "url": "https://www.cohealthmaps.dphe.state.co.us/arcgis/rest/services/OPEN_DATA/cdphe_sccidr/MapServer/6/query",
@@ -101,7 +101,7 @@
       "http_status": 200,
       "bytes": 2197033,
       "sha256": "113173f7baa99c096f65aeb4cef3fceb74c7147583b2b3897fef37e5aad20f6c",
-      "fetched_at": "2026-12-07 10:40:00",
+      "fetched_at": "2026-12-08 12:32:37",
       "attempts": 1
     }
   }
