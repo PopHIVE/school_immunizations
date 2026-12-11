@@ -14,7 +14,7 @@
       }
     }
   ],
-  "checked": "2026-12-10 16:09:18",
+  "checked": "2026-12-11 17:19:54",
   "check_results": {
     "data/WV/standard/data.csv.gz": {
       "measures": ["missing_info: geography_name", "missing_info: grade"]

@@ -18,7 +18,7 @@
       }
     }
   ],
-  "checked": "2026-12-10 16:09:15",
+  "checked": "2026-12-11 17:19:52",
   "check_results": {
     "data/CO/raw/CDPHE_Colorado_School_and_Child_Care_Immunization_County_Data_.csv": {
       "data": "not_compressed"
@@ -57,52 +57,52 @@
     "raw/CDPHE_Colorado_School_and_Child_Care_Immunization_County_Data_.csv": {
       "url": "https://www.cohealthmaps.dphe.state.co.us/arcgis/rest/services/OPEN_DATA/cdphe_sccidr/MapServer/1/query",
       "dest": "raw/CDPHE_Colorado_School_and_Child_Care_Immunization_County_Data_.csv",
-      "status": "failed",
+      "status": "unchanged",
+      "http_status": 200,
       "bytes": 4921025,
       "sha256": "199ba14f05087cdf249fbf64783983be284adca8c50add6da431de6a741d990c",
-      "fetched_at": "2026-12-10 16:05:58",
-      "attempts": 1,
-      "error": "Timeout was reached [www.cohealthmaps.dphe.state.co.us]:\nFailed to connect to www.cohealthmaps.dphe.state.co.us port 443 after 10002 ms: Timeout was reached"
+      "fetched_at": "2026-12-11 17:16:54",
+      "attempts": 1
     },
     "raw/cdphe_sccidr_statewide.csv": {
       "url": "https://www.cohealthmaps.dphe.state.co.us/arcgis/rest/services/OPEN_DATA/cdphe_sccidr/MapServer/4/query",
       "dest": "raw/cdphe_sccidr_statewide.csv",
-      "status": "failed",
+      "status": "unchanged",
+      "http_status": 200,
       "bytes": 68058,
       "sha256": "96adfbaa4f8532f414c58e9615dad982cadc68cfa0e33701c46e171e75d184fb",
-      "fetched_at": "2026-12-10 16:06:08",
-      "attempts": 1,
-      "error": "Timeout was reached [www.cohealthmaps.dphe.state.co.us]:\nFailed to connect to www.cohealthmaps.dphe.state.co.us port 443 after 10002 ms: Timeout was reached"
+      "fetched_at": "2026-12-11 17:16:54",
+      "attempts": 1
     },
     "raw/cdphe_sccidr_district.csv": {
       "url": "https://www.cohealthmaps.dphe.state.co.us/arcgis/rest/services/OPEN_DATA/cdphe_sccidr/MapServer/2/query",
       "dest": "raw/cdphe_sccidr_district.csv",
-      "status": "failed",
+      "status": "unchanged",
+      "http_status": 200,
       "bytes": 9134510,
       "sha256": "016aa7c87f06f03f9dd71acce69694452c57b80c6a8d2ea6d7ed4b7ec266455c",
-      "fetched_at": "2026-12-10 16:06:18",
-      "attempts": 1,
-      "error": "Timeout was reached [www.cohealthmaps.dphe.state.co.us]:\nFailed to connect to www.cohealthmaps.dphe.state.co.us port 443 after 10002 ms: Timeout was reached"
+      "fetched_at": "2026-12-11 17:16:56",
+      "attempts": 1
     },
     "raw/cdphe_sccidr_facility_2017_2022.csv.gz": {
       "url": "https://www.cohealthmaps.dphe.state.co.us/arcgis/rest/services/OPEN_DATA/cdphe_sccidr/MapServer/5/query",
       "dest": "raw/cdphe_sccidr_facility_2017_2022.csv.gz",
-      "status": "failed",
+      "status": "unchanged",
+      "http_status": 200,
       "bytes": 4704335,
       "sha256": "f6f4dccf9a38136e11d6d09170c188159f5cd36901249eb3e3897c9ab3f5ed99",
-      "fetched_at": "2026-12-10 16:06:28",
-      "attempts": 1,
-      "error": "arcgis: file1f8cfed82f5.csv could not be downloaded from https://www.cohealthmaps.dphe.state.co.us/arcgis/rest/services/OPEN_DATA/cdphe_sccidr/MapServer/5/query (Timeout was reached [www.cohealthmaps.dphe.state.co.us]:\nFailed to connect to www.cohealthmaps.dphe.state.co.us port 443 after 10002 ms: Timeout was reached) and there is no committed copy to fall back on"
+      "fetched_at": "2026-12-11 17:17:20",
+      "attempts": 1
     },
     "raw/cdphe_sccidr_facility_2023_2025.csv.gz": {
       "url": "https://www.cohealthmaps.dphe.state.co.us/arcgis/rest/services/OPEN_DATA/cdphe_sccidr/MapServer/6/query",
       "dest": "raw/cdphe_sccidr_facility_2023_2025.csv.gz",
-      "status": "failed",
+      "status": "unchanged",
+      "http_status": 200,
       "bytes": 2197033,
       "sha256": "113173f7baa99c096f65aeb4cef3fceb74c7147583b2b3897fef37e5aad20f6c",
-      "fetched_at": "2026-12-10 16:06:38",
-      "attempts": 1,
-      "error": "arcgis: file1f8cf9d595c.csv could not be downloaded from https://www.cohealthmaps.dphe.state.co.us/arcgis/rest/services/OPEN_DATA/cdphe_sccidr/MapServer/6/query (Timeout was reached [www.cohealthmaps.dphe.state.co.us]:\nFailed to connect to www.cohealthmaps.dphe.state.co.us port 443 after 10002 ms: Timeout was reached) and there is no committed copy to fall back on"
+      "fetched_at": "2026-12-11 17:17:30",
+      "attempts": 1
     }
   }
 }
