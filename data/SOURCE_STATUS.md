@@ -1,6 +1,6 @@
 # Source status
 
-Checked 2026-12-07 19:01 UTC by `scripts/check_sources.R`. Do not edit by hand.
+Checked 2026-12-15 00:43 UTC by `scripts/check_sources.R`. Do not edit by hand.
 
 Status values: `ok`, `new files` (posted upstream, not in raw/), `upstream changed` (ETag or Last-Modified differs from the last fetch), `stale` (the school year that should be available by now has not been ingested), `unreachable` (an HTTP error), `no response` (the runner could not connect; check from a workstation), `pattern matched nothing`, `not automatable` (manual, request or dashboard sources; staleness only), `unverifiable` (site blocks this client).
 
@@ -24,7 +24,7 @@ Status values: `ok`, `new files` (posted upstream, not in raw/), `upstream chang
 | CT | socrata_school_exempt_all | socrata | ok | 2025 | 2025 |  |
 | CT | all_grades_workbook | manual | not automatable |  | 2024 |  |
 | DC | dc_health_mmr_by_school | request | unverifiable | 2025 |  | site blocks datacenter IPs; not checked from CI |
-| DE | dph_school_survey | index_page | stale | 2025 | 2022 | 5 unmatched data link(s) on page, e.g. varicellaimmunitystatement.pdf; schoolvaccinationmedicalexemptionform.pdf; supplementalschoolvaccinationmedicalexemptionform.pdf \| expected school year 2025, latest ingested 2022 |
+| DE | dph_school_survey | index_page | unreachable | 2025 | 2022 | page fetch failed: https://dhss.delaware.gov/dph/dpc/school-immunizations/ \| expected school year 2025, latest ingested 2022 |
 | FL | flhealthcharts_kindergarten | report_viewer | ok | 2025 | 2025 |  |
 | FL | scraped_exemptions | manual | not automatable |  |  |  |
 | GA | dph_no_source | request | not automatable | 2025 |  |  |
@@ -40,7 +40,7 @@ Status values: `ok`, `new files` (posted upstream, not in raw/), `upstream chang
 | LA | ldh_parish_workbook | manual | not automatable | 2025 |  |  |
 | MA | mass_gov_current | index_page | unverifiable | 2025 |  | site blocks datacenter IPs; not checked from CI |
 | MA | mass_gov_archive | index_page | unverifiable | 2025 |  | site blocks datacenter IPs; not checked from CI |
-| MD | mdh_by_school | index_page | ok | 2025 | 2025 | 5 unmatched data link(s) on page, e.g. ImmuNet_Reminder-Recall-Request.pdf; 2018-2019-Maryland-Schools-Kindergarten.xlsx; 2017-2018-Maryland-Schools-Kindergarten.xlsx |
+| MD | mdh_by_school | index_page | unverifiable | 2025 | 2025 | HTTP 403: site refused this client; check from a workstation |
 | ME | mecdc_workbooks | index_page | stale | 2025 | 2024 | 59 unmatched data link(s) on page, e.g. 2025%20Healthcare%20Facility%20Immunization%20Assessment%20Report%20FINAL_3.pdf; 2024%20HCW%20Immunization%20Assessment%20FINAL.pdf; 2023%20Healthcare%20Worker%20Immunization%20Assessment%20FINAL%20DRAFT.pdf \| expected school year 2025, latest ingested 2024 |
 | MI | mdhhs_building_files | index_page | stale | 2025 | 2024 | 7 unmatched data link(s) on page, e.g. MDHHS-Dept-Overview.pdf; Nonmedical-Waiver-Frequently-Asked-Questions.pdf; School-Summary_ADA_2025.pdf \| expected school year 2025, latest ingested 2024 |
 | MN | mdh_county_workbooks | index_page | ok | 2025 | 2025 | 36 unmatched data link(s) on page, e.g. aisrsumm2526.pdf; kdistrict2526.xlsx; kschool2526.xlsx |
@@ -67,9 +67,9 @@ Status values: `ok`, `new files` (posted upstream, not in raw/), `upstream chang
 | SC | dph_county_page | dashboard | stale | 2025 | 2022 | expected school year 2025, latest ingested 2022 |
 | SD | doh_data_request | request | not automatable | 2025 |  |  |
 | TN | tdh_mmr_county | static | ok |  | 2024 |  |
-| TN | kindergarten_compliance_pdf | index_page | unverifiable | 2025 | 2024 | HTTP 403: site refused this client; check from a workstation \| expected school year 2025, latest ingested 2024 |
-| TN | kindergarten_school_reports_pdf | index_page | unverifiable |  | 2018 | HTTP 403: site refused this client; check from a workstation |
-| TN | kindergarten_survey_csv | static | unverifiable |  | 2021 | HTTP 403 for https://www.tn.gov/content/dam/tn/health/documents/cedep/coverage-rate-dashboard/KINDERGARTEN_SURVEY.csv; check from a workstation |
+| TN | kindergarten_compliance_pdf | index_page | stale | 2025 | 2024 | 175 unmatched data link(s) on page, e.g. 2024-Immunization-Status-Survey-of-24-Month-Old-Children.pdf; 2023_Immunization_Status_Survey_of_24-Month-Old_Children.pdf; 2022-24-Month-Old-Survey.pdf \| expected school year 2025, latest ingested 2024 |
+| TN | kindergarten_school_reports_pdf | index_page | ok |  | 2018 | 177 unmatched data link(s) on page, e.g. 2024-Immunization-Status-Survey-of-24-Month-Old-Children.pdf; 2023_Immunization_Status_Survey_of_24-Month-Old_Children.pdf; 2022-24-Month-Old-Survey.pdf |
+| TN | kindergarten_survey_csv | static | ok |  | 2021 |  |
 | TX | dshs_coverage_workbooks | index_page | ok | 2025 | 2025 | 7 unmatched data link(s) on page, e.g. 2025-2026-annual-report-of-immunization-status-of-students.pdf; 2024-2025_Annual_Report_of_Immunization_Status_of_Students.pdf; 2023-2024_Annual_Report_of_Immunization_Status_of_Students.pdf |
 | TX | dshs_conscientious_exemptions | index_page | ok | 2025 | 2025 | 8 unmatched data link(s) on page, e.g. 2025-2026-conscientious-exemptions-by-school-district.pdf; 2024-2025_K-12_Conscientious_Exemptions_by_District.pdf; 2023-2024_K-12_Conscientious_Exemptions_by_District.pdf |
 | UT | udhhs_exemption_workbook | request | not automatable | 2025 |  |  |
