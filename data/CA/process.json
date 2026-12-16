@@ -14,7 +14,7 @@
       }
     }
   ],
-  "checked": "2026-12-15 21:02:07",
+  "checked": "2026-12-16 13:02:41",
   "check_results": {
     "data/CA/standard/data_grade7.csv.gz": {
       "measures": ["missing_info: geography_name", "missing_info: grade"]
@@ -47,9 +47,9 @@
       "status": "failed",
       "bytes": 40771,
       "sha256": "e49eb79cdba992ba5301308382e7004dbf05cb328774b3bb245a6e5e101929d8",
-      "fetched_at": "2026-09-11 15:16:20",
+      "fetched_at": "2026-12-16 12:57:23",
       "attempts": 3,
-      "error": "attempt 1: SSL peer certificate or SSH remote key was not OK [www.cdph.ca.gov]:\nSSL certificate problem: unable to get local issuer certificate; attempt 2: SSL peer certificate or SSH remote key was not OK [www.cdph.ca.gov]:\nSSL certificate problem: unable to get local issuer certificate; attempt 3: SSL peer certificate or SSH remote key was not OK [www.cdph.ca.gov]:\nSSL certificate problem: unable to get local issuer certificate"
+      "error": "attempt 1: HTTP 404; attempt 2: HTTP 404; attempt 3: HTTP 404"
     },
     "raw/CA_KG_cdph_2023-24.xlsx": {
       "url": "https://www.cdph.ca.gov/Programs/CID/DCDC/CDPH%20Document%20Library/Immunization/2023-24GradeKReport.xlsx",
@@ -57,9 +57,9 @@
       "status": "failed",
       "bytes": 48072,
       "sha256": "661b8acd1a830adfbcb1e187e00b0ef772484c5b097e7fd40afbd9d213301959",
-      "fetched_at": "2026-09-11 15:16:43",
+      "fetched_at": "2026-12-16 12:58:00",
       "attempts": 3,
-      "error": "attempt 1: SSL peer certificate or SSH remote key was not OK [www.cdph.ca.gov]:\nSSL certificate problem: unable to get local issuer certificate; attempt 2: SSL peer certificate or SSH remote key was not OK [www.cdph.ca.gov]:\nSSL certificate problem: unable to get local issuer certificate; attempt 3: SSL peer certificate or SSH remote key was not OK [www.cdph.ca.gov]:\nSSL certificate problem: unable to get local issuer certificate"
+      "error": "attempt 1: HTTP 404; attempt 2: HTTP 404; attempt 3: HTTP 404"
     },
     "raw/CA_KG_cdph_2022-23.xlsx": {
       "url": "https://www.cdph.ca.gov/Programs/CID/DCDC/CDPH%20Document%20Library/Immunization/2022-23GradeKReport.xlsx",
@@ -67,9 +67,9 @@
       "status": "failed",
       "bytes": 93122,
       "sha256": "d5f879fdc57f86a8c060a711ad4c9f4832c617ed46ab3900c77005d1cdd7d0b1",
-      "fetched_at": "2026-09-11 15:17:06",
+      "fetched_at": "2026-12-16 12:58:31",
       "attempts": 3,
-      "error": "attempt 1: SSL peer certificate or SSH remote key was not OK [www.cdph.ca.gov]:\nSSL certificate problem: unable to get local issuer certificate; attempt 2: SSL peer certificate or SSH remote key was not OK [www.cdph.ca.gov]:\nSSL certificate problem: unable to get local issuer certificate; attempt 3: SSL peer certificate or SSH remote key was not OK [www.cdph.ca.gov]:\nSSL certificate problem: unable to get local issuer certificate"
+      "error": "attempt 1: HTTP 404; attempt 2: HTTP 404; attempt 3: HTTP 404"
     },
     "raw/CA_7th_cdph_2019-20.xlsx": {
       "url": "https://www.cdph.ca.gov/Programs/CID/DCDC/CDPH%20Document%20Library/Immunization/2020SchoolAssessmentReport.xlsx",
@@ -77,9 +77,9 @@
       "status": "failed",
       "bytes": 60802,
       "sha256": "3a44897bee31856a6f656d6d4444dce9b18bb72bd8025df417bb89ba930440a8",
-      "fetched_at": "2026-09-11 15:17:30",
+      "fetched_at": "2026-12-16 12:59:00",
       "attempts": 3,
-      "error": "attempt 1: SSL peer certificate or SSH remote key was not OK [www.cdph.ca.gov]:\nSSL certificate problem: unable to get local issuer certificate; attempt 2: SSL peer certificate or SSH remote key was not OK [www.cdph.ca.gov]:\nSSL certificate problem: unable to get local issuer certificate; attempt 3: SSL peer certificate or SSH remote key was not OK [www.cdph.ca.gov]:\nSSL certificate problem: unable to get local issuer certificate"
+      "error": "attempt 1: HTTP 404; attempt 2: HTTP 404; attempt 3: HTTP 404"
     }
   }
 }
