@@ -2,7 +2,7 @@
   {
     "id": "socrata_2019_on",
     "access": "socrata",
-    "url": "https://health.data.ny.gov/api/views/btkd-y8bp/rows.csv?accessType=DOWNLOAD",
+    "url": "https://health.data.ny.gov/api/v3/views/btkd-y8bp/export.csv",
     "page_url": "https://health.data.ny.gov/Health/School-Immunization-Survey-Beginning-2019-20-Schoo/btkd-y8bp",
     "pattern": null,
     "type": "csv",
@@ -20,7 +20,7 @@
   {
     "id": "socrata_2012_2018",
     "access": "socrata",
-    "url": "https://health.data.ny.gov/api/views/5pme-xbs5/rows.csv?accessType=DOWNLOAD",
+    "url": "https://health.data.ny.gov/api/v3/views/5pme-xbs5/export.csv",
     "page_url": "https://health.data.ny.gov/Health/School-Immunization-Survey-From-School-Year-2012-2/5pme-xbs5",
     "pattern": null,
     "type": "csv",
