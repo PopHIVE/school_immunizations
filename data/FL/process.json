@@ -37,7 +37,7 @@
       }
     }
   ],
-  "checked": "2026-12-20 07:18:11",
+  "checked": "2026-12-21 08:03:01",
   "check_results": {
     "data/FL/standard/data_exemptions.csv.gz": {
       "measures": ["missing_info: geography_name", "missing_info: grade"]
@@ -121,9 +121,9 @@
       "http_status": 200,
       "bytes": 15735,
       "sha256": "01f3d7efe19ee5f042ad93b969dc777ae3d71301b2910717d2e0b3e2a617faa4",
-      "etag": "W/\"656e42e65190dd1:0\"",
-      "last_modified": "Sun, 20 Dec 2026 07:15:32 GMT",
-      "fetched_at": "2026-12-20 07:15:33",
+      "etag": "W/\"6be8f6a2191dd1:0\"",
+      "last_modified": "Mon, 21 Dec 2026 08:00:59 GMT",
+      "fetched_at": "2026-12-21 08:01:00",
       "attempts": 1
     },
     "raw/FL_kindergarten_early10yr.xlsx": {
@@ -133,9 +133,9 @@
       "http_status": 200,
       "bytes": 15863,
       "sha256": "ad861f9843bb29cfaf77259f7aff5e8d9ba952c8c9b057e394031fa2b8587028",
-      "etag": "W/\"9bd58de75190dd1:0\"",
-      "last_modified": "Sun, 20 Dec 2026 07:15:34 GMT",
-      "fetched_at": "2026-12-20 07:15:35",
+      "etag": "W/\"28b7e46b2191dd1:0\"",
+      "last_modified": "Mon, 21 Dec 2026 08:01:02 GMT",
+      "fetched_at": "2026-12-21 08:01:02",
       "attempts": 1
     }
   }

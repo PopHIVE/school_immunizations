@@ -14,7 +14,7 @@
       }
     }
   ],
-  "checked": "2026-12-20 07:18:10",
+  "checked": "2026-12-21 08:03:01",
   "check_results": {
     "data/AK/standard/data.csv.gz": {
       "measures": ["missing_info: grade", "missing_info: geography_name", "missing_info: type"]
