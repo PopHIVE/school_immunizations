@@ -185,6 +185,19 @@ if (!identical(process$raw_state, raw_state) ||
       "ERIE physica" = "ERIE"
     ))
 
+  # The 2025-26 rows of the newer file (first published October 2026) add three
+  # more: the NYC borough rows, which every year carry the city's public
+  # schools as one row per borough, name two boroughs rather than their counties
+  # ("BROOKLYN" for Kings, "STATEN ISLAND" for Richmond), and Rose Valley
+  # Mennonite School in Clyde (BEDS prefix 65, Wayne) reads "Warne". The
+  # unknown labels made join_county_fips() stop, and because dcf only saves a
+  # script's status when raw_state changes, the failure was not recorded and
+  # NY silently stayed on 2024-25.
+  new_rates <- new_rates %>%
+    mutate(County = recode(County,
+      "BROOKLYN" = "KINGS", "STATEN ISLAND" = "RICHMOND", "Warne" = "WAYNE"
+    ))
+
   data <- bind_rows(old_rates, new_rates) %>%
     mutate(
       end_year = as.integer(str_sub(`Report Period`, -4, -1)),
