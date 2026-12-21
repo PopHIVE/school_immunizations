@@ -1,6 +1,6 @@
 # Source status
 
-Checked 2026-12-15 00:43 UTC by `scripts/check_sources.R`. Do not edit by hand.
+Checked 2026-12-21 14:24 UTC by `scripts/check_sources.R`. Do not edit by hand.
 
 Status values: `ok`, `new files` (posted upstream, not in raw/), `upstream changed` (ETag or Last-Modified differs from the last fetch), `stale` (the school year that should be available by now has not been ingested), `unreachable` (an HTTP error), `no response` (the runner could not connect; check from a workstation), `pattern matched nothing`, `not automatable` (manual, request or dashboard sources; staleness only), `unverifiable` (site blocks this client).
 
@@ -24,13 +24,13 @@ Status values: `ok`, `new files` (posted upstream, not in raw/), `upstream chang
 | CT | socrata_school_exempt_all | socrata | ok | 2025 | 2025 |  |
 | CT | all_grades_workbook | manual | not automatable |  | 2024 |  |
 | DC | dc_health_mmr_by_school | request | unverifiable | 2025 |  | site blocks datacenter IPs; not checked from CI |
-| DE | dph_school_survey | index_page | unreachable | 2025 | 2022 | page fetch failed: https://dhss.delaware.gov/dph/dpc/school-immunizations/ \| expected school year 2025, latest ingested 2022 |
+| DE | dph_school_survey | index_page | stale | 2025 | 2022 | 5 unmatched data link(s) on page, e.g. varicellaimmunitystatement.pdf; schoolvaccinationmedicalexemptionform.pdf; supplementalschoolvaccinationmedicalexemptionform.pdf \| expected school year 2025, latest ingested 2022 |
 | FL | flhealthcharts_kindergarten | report_viewer | ok | 2025 | 2025 |  |
 | FL | scraped_exemptions | manual | not automatable |  |  |  |
 | GA | dph_no_source | request | not automatable | 2025 |  |  |
 | HI | doh_exemption_reports | index_page | ok | 2025 | 2025 | 13 unmatched data link(s) on page, e.g. 11-157.pdf; Immunization_Examination_Req_Report_for_School_Year_25_26.pdf; Immunization_Examination_Req_Report_for_School_Year_24_25.pdf |
 | IA | audit_exemption_csvs | manual | stale | 2025 | 2024 | expected school year 2025, latest ingested 2024 |
-| IA | kindergarten_summary_pdf | index_page | ok | 2025 | 2025 | 19 unmatched data link(s) on page, e.g. K-12%20Immunization%20Summary%202025-26.pdf; K-12%20Grade%20Summary%20by%20School%202025-26.pdf; K-12%20Grade%20Summary%20by%20School%202024-25.pdf |
+| IA | kindergarten_summary_pdf | index_page | unreachable | 2025 | 2025 | page fetch failed: https://publications.iowa.gov/cgi/search/simple?q=Kindergarten+School+Summary&_action_search=Search, https://publications.iowa.gov/cgi/search/simple?q=Kindergarten+School+Summary&_action_search=Search&search_offset=20 |
 | ID | dhw_data_request | request | not automatable | 2025 |  |  |
 | IL | isbe_public_use_files | manual | not automatable | 2025 |  |  |
 | IN | idoh_ckan | ckan | ok | 2025 | 2025 |  |
@@ -55,8 +55,8 @@ Status values: `ok`, `new files` (posted upstream, not in raw/), `upstream chang
 | NJ | njdoh_status_reports | manual | not automatable | 2025 |  |  |
 | NM | nmdoh_exemption_csvs | manual | not automatable | 2025 |  |  |
 | NV | dpbh_mmr_workbook | request | not automatable | 2025 |  |  |
-| NY | socrata_2019_on | socrata | upstream changed | 2025 | 2024 | server: "anVsaWV0dC4xMzcwNF8xXzY1RndWTERzeXR1cDU2aDFVdkVLN1Q1VXBaY2xR---gzipkj18_odLqAZH32B0YcJZ6BYIL8w--gzip" / Fri, 02 Oct 2026 20:00:29 GMT; recorded: "anVsaWV0dC4xMzcwNF8xXzYyRndWTERzeXR1cDU2aDFVdkVLN1Q1VXBaY2xR---gzipkj18_odLqAZH32B0YcJZ6BYIL8w--gzip--gzip" / Tue, 23 Jun 2026 12:49:12 GMT \| expected school year 2025, latest ingested 2024 |
-| NY | socrata_2012_2018 | socrata | ok |  | 2018 |  |
+| NY | socrata_2019_on | socrata | unreachable | 2025 | 2024 | HTTP 410 for https://health.data.ny.gov/api/views/btkd-y8bp/rows.csv?accessType=DOWNLOAD \| expected school year 2025, latest ingested 2024 |
+| NY | socrata_2012_2018 | socrata | unreachable |  | 2018 | HTTP 410 for https://health.data.ny.gov/api/views/5pme-xbs5/rows.csv?accessType=DOWNLOAD |
 | OH | dataohio_dashboard | dashboard | not automatable | 2025 |  |  |
 | OK | osdh_county_tables | index_page | ok | 2025 | 2025 | 17 unmatched data link(s) on page, e.g. Title-70-Oklahoma-School-Immunization-Law.pdf; immunization-regulations.pdf; Guide%20To%20Immunization%20Requirements.pdf |
 | OK | osdh_school_level | index_page | ok | 2025 | 2025 | 21 unmatched data link(s) on page, e.g. Title-70-Oklahoma-School-Immunization-Law.pdf; immunization-regulations.pdf; Guide%20To%20Immunization%20Requirements.pdf |
