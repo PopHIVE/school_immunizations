@@ -131,18 +131,47 @@ if (!identical(process$raw_state, raw_state) ||
     d
   }
 
+  # ---- Export format ------------------------------------------------------------
+  # The scales above describe the retired api/views/<id>/rows.csv export, which
+  # began returning HTTP 410 in December 2026. Its replacement,
+  # api/v3/views/<id>/export.csv, prints EVERY share of both files in percent
+  # points with a "%" sign ("99.20%"; the 2012-19 religious share that the old
+  # export gave as 1 is "100%"). Otherwise the rows are identical: compared
+  # on 2026-12-21, every row of both files matched the committed copies once
+  # put on one scale. The 2012-19 file is fetched once and kept, so its
+  # committed copy stays in the old format; the format is therefore decided per
+  # file, and a file whose share cells are a mix of the two is an error.
+  # clean_numeric() strips the "%".
+  is_v3_export <- function(d, label) {
+    v <- unlist(d[grepl("^pct_", names(d))], use.names = FALSE)
+    v <- trimws(v[!is.na(v)])
+    v <- v[v != ""]
+    pct <- grepl("%$", v)
+    if (any(pct) && !all(pct)) {
+      stop(sprintf("NY %s: %d of %d share cells carry a %% sign; expected all or none",
+                   label, sum(pct), length(pct)), call. = FALSE)
+    }
+    length(v) > 0 && all(pct)
+  }
+  declare <- function(cols, scale) setNames(rep(scale, length(cols)), cols)
+
   new_rates <- rename_measures(raw_new)
-  new_scales <- setNames(rep("rate", sum(grepl("^pct_", names(new_rates)))),
-                         grep("^pct_", names(new_rates), value = TRUE))
+  new_pct <- grep("^pct_", names(new_rates), value = TRUE)
+  new_scales <- declare(new_pct,
+                        if (is_v3_export(new_rates, "2019+")) "percent" else "rate")
   new_rates <- to_rate(new_rates, new_scales)
 
   old_rates <- rename_measures(raw_old)
   old_pct <- grep("^pct_", names(old_rates), value = TRUE)
-  old_scales <- setNames(
-    ifelse(old_pct %in% c("pct_medical_exemptions", "pct_religious_exempt"),
-           "rate", "percent"),
-    old_pct
-  )
+  old_scales <- if (is_v3_export(old_rates, "2012-19")) {
+    declare(old_pct, "percent")
+  } else {
+    setNames(
+      ifelse(old_pct %in% c("pct_medical_exemptions", "pct_religious_exempt"),
+             "rate", "percent"),
+      old_pct
+    )
+  }
   old_rates <- to_rate(old_rates, old_scales)
 
   # The county label is spelt three ways in the 2012-19 file that the newer
