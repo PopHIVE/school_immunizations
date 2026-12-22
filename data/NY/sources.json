@@ -9,7 +9,7 @@
     "dest_glob": "raw/ny_school_immunization_survey.csv",
     "publish_month": 6,
     "publish_lag_years": 1,
-    "latest_year_ingested": 2024,
+    "latest_year_ingested": 2025,
     "ci_reachable": true,
     "notes": "School Immunization Survey, 2019-20 onward, by school.",
     "last_check_time": "2026-12-21 14:23:07",
