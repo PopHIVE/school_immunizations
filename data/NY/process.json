@@ -18,7 +18,7 @@
       }
     }
   ],
-  "checked": "2026-12-22 08:09:02",
+  "checked": "2026-12-23 08:02:01",
   "check_results": {
     "data/NY/raw/ny_school_immunization_survey_2012_2018.csv": {
       "data": "not_compressed"
@@ -44,13 +44,13 @@
     "raw/ny_school_immunization_survey.csv": {
       "url": "https://health.data.ny.gov/api/v3/views/btkd-y8bp/export.csv",
       "dest": "raw/ny_school_immunization_survey.csv",
-      "status": "updated",
-      "http_status": 200,
+      "status": "unchanged",
+      "http_status": 304,
       "bytes": 9556484,
       "sha256": "239c42757457f9331ec7c93f49696e7c618264a8cf8b6864593791dad89d9bf4",
       "etag": "W/\"K1YQ-WJgzcdrZ3_5V6uh-4J_jnGPrfeL4hCjbWNXy1I--gzip\"",
       "last_modified": "Tue, 22 Dec 2026 08:07:49 GMT",
-      "fetched_at": "2026-12-22 08:07:51",
+      "fetched_at": "2026-12-23 08:00:39",
       "attempts": 1
     },
     "raw/ny_school_immunization_survey_2012_2018.csv": {
@@ -59,7 +59,7 @@
       "status": "skipped",
       "bytes": 8810179,
       "sha256": "687d6552b08d70ef457158417df00647229309e2c7d9e42fbd4800d14fd88192",
-      "fetched_at": "2026-12-22 08:07:51",
+      "fetched_at": "2026-12-23 08:00:39",
       "attempts": 0
     }
   }
