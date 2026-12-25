@@ -14,7 +14,7 @@
       }
     }
   ],
-  "checked": "2026-12-24 08:01:51",
+  "checked": "2026-12-25 08:19:27",
   "check_results": {
     "data/MO/standard/data.csv.gz": {
       "measures": ["missing_info: geography_name", "missing_info: grade"]
