@@ -32,7 +32,7 @@
       }
     }
   ],
-  "checked": "2026-12-31 08:50:50",
+  "checked": "2027-01-01 09:01:38",
   "check_results": {
     "data/DE/standard/data.csv.gz": {
       "measures": ["missing_info: geography_name", "missing_info: type", "missing_info: grade"]
